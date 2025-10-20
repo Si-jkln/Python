@@ -1,0 +1,13 @@
+Docstring
+Explicam o que a função faz e documentam de que tipos de parâmetros ela precisará
+def add(x, y):
+		
+	"""
+	retorna x + y
+	:param x: int
+	:param y: int
+	:return: int soma de x + y
+	"""
+return x + y
+
+Só use variáveis quando necessário
